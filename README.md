@@ -16,10 +16,10 @@ To use `cls` on Linux:
 
 1. Download `cls`. If you are using TeX live:
     1. Run `mkdir -p ~/texmf/tex/latex/kms-article`
-    2. Run `ln -s ~/<repo_address>/cls/ ~/texmf/tex/latex/kms-article`
+    2. Run `ln -s ~/<repo_address>/ ~/texmf/tex/latex/kms-article`
 
 3. run `pdflatex <name.tex>` two times (for `lastpage` to create numbering).
-4. Add `biber`/`bibtex` and then `pdflatex` once more, if you're using bibliography.
+4. Add `biber`/`bibtex` and then `pdflatex` once more, if you're using bibliography (check Makefile for reference).
 
 To use `cls` on Overleaf:
 1. Download `cls`
