@@ -1,12 +1,16 @@
 \documentclass{kms-article}
 
 \setLectureTitle{Template pre vedúcich}
-\setAuthorName{Denys Andrukhovskyi}
-\setCampTitle{Jesenné nespojené nesústredenie na Petržalke}
-%30. októbra 2025
-\setLectureDate{\today}
+\setAuthorName{Denys Andrukhovskyi \\ \href{mailto:denys.andrukhovskyi@trojsten.sk}{denys.andrukhovskyi@trojsten.sk}}
 
 \usepackage{lipsum}
+
+% Ak mas bibliografiu, vies ju pridat takto
+\usepackage{biblatex}
+% nazov subora nemusi byt takyto, mozes mat viacero suborov (ale mal by stacit aj jeden)
+\addbibresource{bibliography.bib}
+% ak chces pridat zdroje ktore nemas ako citovat v texte --- napr. ak si sa inspiroval kuskami teorie, alebo chce to byt "further reading"
+\nocite{MA, StS, excalibur}
 
 \begin{document}
 \maketitle
@@ -98,7 +102,9 @@ Zruš \verb|\maketitle| ak sa ti nepáči.
 
 \lipsum[1-5]
 
+\printbibliography
+
 \newpage
-% \printhints
+\printhints
 
 \end{document}
