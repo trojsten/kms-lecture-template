@@ -1,4 +1,8 @@
 *.pdf
+
+!logos/trojsten.pdf
+!logos/kms.pdf
+
 *.aux
 *.log
 *.out
